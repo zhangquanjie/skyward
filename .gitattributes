@@ -1,0 +1,3 @@
+magisk/skyward-pja110-survival/*.sh text eol=lf
+magisk/skyward-pja110-survival/module.prop text eol=lf
+magisk/skyward-pja110-survival/modules.load.recovery.patched text eol=lf
