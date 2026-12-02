@@ -12,6 +12,12 @@ STOCK_LIST=6890e32e6d3c6d1f18ed36b9fd29a6933733a5a22ed6baa93d3bdb828791e027
 LEGACY_CRLF_LIST=643f0e5ea3f6527c657eb553ae4575c948fb1df36af583b71d61b87fe3f0cbac
 LEGACY_UTF16_LF_LIST=0c0de433147ba090a3f30c0a02eeb455217805a097713535c3872d55e0ff4bbb
 
+VENDOR_BUILD=$(getprop ro.vendor.build.date.utc)
+if [ "$VENDOR_BUILD" != 1796029431 ]; then
+  echo "skipping vendor build $VENDOR_BUILD; this module targets crDroid 20261130"
+  exit 0
+fi
+
 # ZIPs assembled from a Windows checkout may have converted this data file to
 # CRLF. Normalize it before hashing or embedding it in vendor_boot; otherwise
 # the trailing CR becomes part of every kernel module filename.
