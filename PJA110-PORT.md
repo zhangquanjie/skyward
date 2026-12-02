@@ -1,5 +1,10 @@
 # OnePlus Ace 2 Pro (PJA110) port
 
+Skyward 0.5.0 for the crDroid Android 17 xigua build dated 2026-11-30
+uses a matched recovery and vendor_boot extracted and repacked from the
+20261130 OTA baseline. Use the image pair from the corresponding release.
+The older image checksums and test notes below apply to their named builds.
+
 This downstream port targets the OnePlus Ace 2 Pro running crDroid Android 17.
 It is based on Skyward by kirklin and remains licensed
 under GPL-3.0-or-later. The upstream project is:
