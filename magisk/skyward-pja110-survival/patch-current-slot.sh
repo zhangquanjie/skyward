@@ -13,8 +13,8 @@ LEGACY_CRLF_LIST=643f0e5ea3f6527c657eb553ae4575c948fb1df36af583b71d61b87fe3f0cba
 LEGACY_UTF16_LF_LIST=0c0de433147ba090a3f30c0a02eeb455217805a097713535c3872d55e0ff4bbb
 
 VENDOR_BUILD=$(getprop ro.vendor.build.date.utc)
-if [ "$VENDOR_BUILD" != 1796029431 ]; then
-  echo "skipping vendor build $VENDOR_BUILD; this module targets crDroid 20261130"
+if [ "$VENDOR_BUILD" != 1797246264 ]; then
+  echo "skipping vendor build $VENDOR_BUILD; this module targets crDroid 20261214"
   exit 0
 fi
 

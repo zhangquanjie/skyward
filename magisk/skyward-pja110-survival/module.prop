@@ -1,6 +1,6 @@
 id=skyward_pja110_survival
 name=Skyward PJA110 OTA Survival
-version=0.5.0-20261130
-versionCode=20261130
+version=0.6.1-20261214
+versionCode=20261214
 author=zhangquanjie
-description=Keeps Skyward 0.5.0 on PJA110 with the crDroid 20261130 vendor build.
+description=Keeps Skyward 0.6.1 on PJA110 with the crDroid 20261214 vendor build.

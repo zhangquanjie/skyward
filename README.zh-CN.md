@@ -8,7 +8,12 @@
 
 ![Skyward 主界面](picture/Screenshot_2026-11-18-22-51-57-918_Skyward.png)
 
-## 当前真机验证版本
+## 最新版本
+
+Skyward 0.6.1 / crDroid 13.2（2026-12-14），已在 B 槽验证启动。
+[下载对应版本](https://github.com/zhangquanjie/skyward/releases/tag/pja110-crDroid-Android17-v0.6.1-20261214)
+
+## 20261118 历史真机验证版本
 
 系统基线：`crDroidAndroid-17.0-20261118-xigua-v13.1`；内核：`5.15.223-g68fc396ad5e5`。
 

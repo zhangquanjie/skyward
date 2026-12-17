@@ -1,5 +1,14 @@
 # OnePlus Ace 2 Pro (PJA110) port
 
+Skyward 0.6.1 targets crDroid 13.2 Android 17 dated 2026-12-14
+with kernel 5.15.227-g171855a5c766. Both images are based on the matching
+20261214 OTA. Boot, DRM, ADB and secure-world initialization were verified
+on slot B; MTP, credential decryption and WLAN need a fresh functional test.
+The matching OTA survival module is restricted to vendor build 1797246264.
+
+- Recovery SHA-256: `ea150b4fb6270968dbe554f1487ac1b4c5352f7a6727573fddf6db12cb0161a8`
+- Vendor boot SHA-256: `ea493ce2a515a3f6c69081964912e38ea4e06d3040eee98909e28ba58ef91e19`
+
 Skyward 0.5.0 for the crDroid Android 17 xigua build dated 2026-11-30
 uses a matched recovery and vendor_boot extracted and repacked from the
 20261130 OTA baseline. Use the image pair from the corresponding release.
