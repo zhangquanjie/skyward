@@ -3,7 +3,7 @@
 Skyward 0.6.1 targets crDroid 13.2 Android 17 dated 2026-12-14
 with kernel 5.15.227-g171855a5c766. Both images are based on the matching
 20261214 OTA. Boot, DRM, ADB and secure-world initialization were verified
-on slot B; MTP, credential decryption and WLAN need a fresh functional test.
+on slot B; the device owner also verified MTP, credential decryption and WLAN.
 The matching OTA survival module is restricted to vendor build 1797246264.
 
 - Recovery SHA-256: `ea150b4fb6270968dbe554f1487ac1b4c5352f7a6727573fddf6db12cb0161a8`

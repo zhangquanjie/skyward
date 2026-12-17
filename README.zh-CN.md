@@ -10,7 +10,7 @@
 
 ## 最新版本
 
-Skyward 0.6.1 / crDroid 13.2（2026-12-14），已在 B 槽验证启动。
+Skyward 0.6.1 / crDroid 13.2（2026-12-14），已在 B 槽实机验证启动、ADB、MTP、Data 解密及 Wi-Fi，均正常。
 [下载对应版本](https://github.com/zhangquanjie/skyward/releases/tag/pja110-crDroid-Android17-v0.6.1-20261214)
 
 ## 20261118 历史真机验证版本

@@ -10,7 +10,7 @@ An unofficial Skyward Recovery port for the **OnePlus Ace 2 Pro (PJA110)**, adap
 
 ## Latest release
 
-Skyward 0.6.1 / crDroid 13.2 (2026-12-14), boot verified on slot B.
+Skyward 0.6.1 / crDroid 13.2 (2026-12-14), verified on slot B with working ADB, MTP, data decryption and Wi-Fi.
 [Download the matching release](https://github.com/zhangquanjie/skyward/releases/tag/pja110-crDroid-Android17-v0.6.1-20261214)
 
 ## Historical 20261118 tested release
