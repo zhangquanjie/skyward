@@ -10,8 +10,8 @@
 
 ## 最新版本
 
-Skyward 0.6.1 / crDroid 13.2（2026-12-14），已在 B 槽实机验证启动、ADB、MTP、Data 解密及 Wi-Fi，均正常。
-[下载对应版本](https://github.com/zhangquanjie/skyward/releases/tag/pja110-crDroid-Android17-v0.6.1-20261214)
+Skyward 0.6.1 / crDroid 13.2（2026-12-26），已在 A 槽实机验证启动、ADB、MTP、Data 解密及 Wi-Fi，均正常。
+[下载对应版本](https://github.com/zhangquanjie/skyward/releases/tag/pja110-crDroid-Android17-v0.6.1-20261226)
 
 ## 20261118 历史真机验证版本
 
@@ -48,14 +48,14 @@ Skyward 0.6.1 / crDroid 13.2（2026-12-14），已在 B 槽实机验证启动、
 
 ```text
 fastboot getvar current-slot
-fastboot flash recovery_a skyward-v0.3.1-pja110-crDroid-Android17-20261118.img
-fastboot flash vendor_boot_a vendor_boot-20261118-recovery-fixed.img
+fastboot flash recovery_a skyward-v0.6.1-pja110-20261226.img
+fastboot flash vendor_boot_a vendor_boot-20261226-recovery-fixed.img
 fastboot reboot recovery
 ```
 
 当前槽位为 B 时把 `_a` 改成 `_b`。在新组合确认可启动前，建议另一槽位保留已知可用的回退镜像。
 
-后续 OTA 可在 Magisk 中安装 `skyward-pja110-ota-survival-20261118.zip`。模块只会处理**更新后当前槽位自己的新 vendor_boot**：识别到已知原版模块列表后修正加载顺序，再恢复配套 Recovery；如果 OTA 改变了未知布局，模块会主动拒绝修改，绝不会把旧内核版本的 vendor_boot 复制到新系统。原理与故障处理见 [PJA110-PORT.md](PJA110-PORT.md)。
+可在 Magisk 中安装 `skyward-pja110-ota-survival-0.6.1-20261226.zip`。模块仅在匹配的 20261226 vendor 构建上运行，后续 OTA 后请重新核对兼容性。
 
 ## 开发与致谢
 

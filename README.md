@@ -10,8 +10,8 @@ An unofficial Skyward Recovery port for the **OnePlus Ace 2 Pro (PJA110)**, adap
 
 ## Latest release
 
-Skyward 0.6.1 / crDroid 13.2 (2026-12-14), verified on slot B with working ADB, MTP, data decryption and Wi-Fi.
-[Download the matching release](https://github.com/zhangquanjie/skyward/releases/tag/pja110-crDroid-Android17-v0.6.1-20261214)
+Skyward 0.6.1 / crDroid 13.2 (2026-12-26), verified on slot A with working ADB, MTP, data decryption and Wi-Fi.
+[Download the matching release](https://github.com/zhangquanjie/skyward/releases/tag/pja110-crDroid-Android17-v0.6.1-20261226)
 
 ## Historical 20261118 tested release
 
@@ -48,14 +48,14 @@ Back up important data and confirm the current slot before flashing. Example for
 
 ```text
 fastboot getvar current-slot
-fastboot flash recovery_a skyward-v0.3.1-pja110-crDroid-Android17-20261118.img
-fastboot flash vendor_boot_a vendor_boot-20261118-recovery-fixed.img
+fastboot flash recovery_a skyward-v0.6.1-pja110-20261226.img
+fastboot flash vendor_boot_a vendor_boot-20261226-recovery-fixed.img
 fastboot reboot recovery
 ```
 
 Replace `_a` with `_b` when the active target is slot B. Keep a known-working image for the other slot until the new pair is verified.
 
-For future OTAs, install `skyward-pja110-ota-survival-20261118.zip` in Magisk. It patches the **new active slot's own vendor_boot** only when its stock module list is recognized, then restores the paired recovery. It deliberately refuses unknown OTA layouts instead of copying an old vendor_boot across kernel versions. See [PJA110-PORT.md](PJA110-PORT.md) for details.
+Install the optional `skyward-pja110-ota-survival-0.6.1-20261226.zip` in Magisk. It only runs on the matching 20261226 vendor build. Check compatibility again after an OTA.
 
 ## Development
 
